@@ -3,3 +3,85 @@
 	padding: 0;
 	box-sizing: border-box;
 }
+img {
+	max-width: 100%;
+}
+
+p {
+	margin-bottom: 10px;
+}
+header {
+	ul {
+		padding-inline-start: 40px;
+	}
+
+	a {
+		color: black;
+
+		&:hover,
+		&:focus {
+			color: red;
+		}
+
+		&:visited {
+			color: blueviolet;
+		}
+	}
+
+	/* a:hover{
+
+  } */
+}
+.articles {
+	article {
+		max-width: 500px;
+		padding: 20px;
+		img {
+			height: 300px;
+			width: 100%;
+			object-fit: cover;
+			object-position: center;
+		}
+	}
+}
+
+p:only-child {
+	padding: 10px;
+	background-color: aqua;
+	border-radius: 20px;
+}
+
+p:empty {
+	background-color: red;
+	padding: 10px;
+}
+
+/* article:first-child h3 {
+	color: red;
+} */
+
+article:nth-child(odd) {
+	background-color: rebeccapurple;
+}
+
+section:not(:has(article)) h2 {
+	background-color: brown;
+	padding: 20px;
+}
+
+.articles-wrapper::after {
+	content: "text from css 💫";
+	font-size: 30px;
+	color: red;
+	background-color: black;
+}
+
+.articles-wrapper::before {
+	content: "";
+	height: 20px;
+	display: block;
+	background-color: red;
+	margin-bottom: 20px;
+}
+
+/* 💫 */
